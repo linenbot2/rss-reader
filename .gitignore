@@ -1,0 +1,8 @@
+# rss-reader (linenbot2) local ignores
+coverage/
+Thumbs.db
+dist/
+.vscode/
+.env.*.local
+*.log
+target/
